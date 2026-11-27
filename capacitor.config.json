@@ -1,0 +1,9 @@
+{
+  "appId": "com.kingkcode.ffxivjobwheel",
+  "appName": "FFXIV Job Wheel",
+  "webDir": "src",
+  "backgroundColor": "#0c1530",
+  "android": {
+    "backgroundColor": "#0c1530"
+  }
+}
