@@ -4,9 +4,9 @@ A spinning wheel that picks a random FFXIV job. Filter by Tank, Healer, All DPS,
 
 ## Run it
 
-- **Windows:** `dist/FFXIV-Job-Wheel-1.4.0-portable.exe` runs with no install. `...-setup.exe` installs it with a Start menu shortcut.
-- **macOS:** open `dist/FFXIV-Job-Wheel-1.4.0-mac.dmg` and drag the app to Applications. It is unsigned, so the first time, right-click the app and choose **Open**.
-- **Android:** copy `dist/FFXIV-Job-Wheel-1.4.0-android.apk` to the phone and open it. Android will ask you to allow installs from that app (your browser or file manager) the first time.
+- **Windows:** `dist/FFXIV-Job-Wheel-1.5.0-portable.exe` runs with no install. `...-setup.exe` installs it with a Start menu shortcut.
+- **macOS:** open `dist/FFXIV-Job-Wheel-1.5.0-mac.dmg` and drag the app to Applications. It is unsigned, so the first time, right-click the app and choose **Open**.
+- **Android:** copy `dist/FFXIV-Job-Wheel-1.5.0-android.apk` to the phone and open it. Android will ask you to allow installs from that app (your browser or file manager) the first time.
 - **Any browser:** open `src/index.html`.
 
 Windows SmartScreen may warn about an unknown publisher. Click **More info → Run anyway**.

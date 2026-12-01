@@ -72,10 +72,15 @@
     } catch (_) { /* storage unavailable */ }
   }
 
-  // Drop unknown or duplicate ids, and add any jobs missing from a saved order at the end
+  // Drop unknown or duplicate ids, and slot any jobs missing from a saved order in
+  // right after the job that precedes them in the roster (or at the start)
   function normalizeOrder(ids) {
     const order = [...new Set(ids.filter((id) => JOB_BY_ID[id]))];
-    for (const job of JOBS) if (!order.includes(job.id)) order.push(job.id);
+    JOBS.forEach((job, i) => {
+      if (order.includes(job.id)) return;
+      const prev = i > 0 ? order.indexOf(JOBS[i - 1].id) : -1;
+      order.splice(prev + 1, 0, job.id);
+    });
     return order;
   }
 
